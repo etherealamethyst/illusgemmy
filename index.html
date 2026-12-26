@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>jackie</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&amp;display=swap"/>
+  <style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; justify-content: center;
+         align-items: center; background: #e9e9e9; font-family: 'Lora', Georgia, serif; }
+  .wallpaper {
+    width: min(100vw, calc(100vh * 9 / 16));
+    aspect-ratio: 9 / 16;
+    background: url('wallpaper.png') center / cover no-repeat;
+    color: #000000; text-align: center;
+    padding: 14% 5% 6%;
+    display: flex; flex-direction: column; align-items: stretch; overflow: hidden;
+  }
+  .avatar { align-self: center; width: 38%; aspect-ratio: 1; border-radius: 50%;
+            object-fit: cover; border: 6px solid white; }
+  h1 { margin: -16px 0 2px; font-size: clamp(1.6rem, 6vw, 2.2rem); font-weight: 600; }
+  .bio { margin: 0 0 16px; font-size: clamp(0.95rem, 3.6vw, 1.1rem); }
+  .socials { display: flex; gap: 22px; justify-content: center; margin-bottom: 70px; }
+  .social-icon { display: flex; align-items: center; justify-content: center;
+                 color: #000000; text-decoration: none; font-size: 30px;
+                 transition: transform .15s; }
+  .social-icon:hover { transform: scale(1.12); }
+  .social-icon img { width: 32px; height: 32px; object-fit: contain; }
+  .section { margin: 30px 0 10px; font-size: 1.05rem; font-weight: 600; }
+  .link-btn { display: grid; grid-template-columns: 64px 1fr 20px;
+              align-items: center; gap: 6px; width: 100%;
+              padding: 8px; margin: 10px 0; border-radius: 999px;
+              background: rgba(255, 255, 255, 0.25); color: #000000;
+              text-decoration: none; transition: transform .15s; }
+  .link-btn:hover { transform: scale(1.02); }
+  .link-btn .thumb { width: 64px; height: 64px; border-radius: 50%;
+                     object-fit: cover; background: transparent; }
+  .link-btn .title { text-align: center; font-size: 0.95rem; line-height: 1.3; }
+  .link-btn .dots { text-align: center; font-size: 1.2rem; opacity: .6; }
+    .notice { margin: auto 0 -16px; padding-top: 24px; font-size: 0.65rem; opacity: .8; }
+          @media (max-width: 600px) {
+    body { align-items: flex-start; }
+    .wallpaper { padding: 24% 9% 10%; }
+    .socials { margin-bottom: 70px; }
+    .link-btn { margin: 6px 0; }
+    .notice { margin-bottom: 0; padding-top: 12px; }
+    .link-btn .title { font-size: 0.85rem; }
+  }
+</style>
+</head>
+<html lang="en">
+  <body>
+    <div class="wallpaper">
+      <img src="profile.png" class="avatar" alt="jackie"/>
+      <h1>jackie</h1>
+      <p class="bio">☁️🐰 digital illustrator</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/illusgemmy/" target="_blank" rel="noopener" class="social-icon">
+          <img src="instagram.png" alt=""/>
+        </a>
+        <a href="mailto:jackie.zhao@mail.utoronto.ca" target="_blank" rel="noopener" class="social-icon">
+          <img src="email.png" alt=""/>
+        </a>
+      </div>
+      <a href="https://illusgemmy.netlify.app/" target="_blank" rel="noopener" class="link-btn">
+        <img src="journal.png" class="thumb" alt=""/>
+        <span class="title">art journal 2025: "how does one appreciate the mundane?"</span>
+        <span class="dots">⋮</span>
+      </a>
+      <a href="https://drive.google.com/drive/folders/1ZpycmLMVUY_xUE6cm7lLaUM8ewiWgxTy?usp=sharing" target="_blank" rel="noopener" class="link-btn">
+        <img src="sailormoon.png" class="thumb" alt=""/>
+        <span class="title">story highlight icons</span>
+        <span class="dots">⋮</span>
+      </a>
+      <p class="notice">warning: do not repost anywhere without my explicit consent</p>
+    </div>
+  </body>
+</html>
+</html>
